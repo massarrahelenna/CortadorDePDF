@@ -32,9 +32,18 @@ O **CortadorDePDF** é uma ferramenta simples de linha de comando desenvolvida e
 
 ## Como Usar
 
-O script é executado pelo terminal. A lógica principal é: você fornece um arquivo de **entrada** e diz quais **páginas** quer em um arquivo de **saída**.
+Esta ferramenta funciona de modo interativo. Você não precisa passar argumentos ao executá-la.
 
-### Sintaxe Básica
+1.  Rode o script no seu terminal:
+    ```bash
+    python3 cortador.py
+    ```
 
-```bash
-python3 cortador.py -i <arquivo_entrada.pdf> [OPÇÕES]
+2.  O script vai solicitar o caminho para o arquivo que você deseja dividir:
+    ```
+    Caminho do PDF original:
+    ```
+
+3.  Digite ou cole o caminho completo do seu arquivo PDF (ex: `documentos/meu_arquivo.pdf`) e pressione Enter.
+
+4.  Pronto! A ferramenta irá informar o total de páginas e salvará cada uma delas como um novo arquivo PDF no mesmo diretório.
