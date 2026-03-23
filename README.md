@@ -1,49 +1,49 @@
-# CortadorDePDF
+# PDF Splitter
 
-O **CortadorDePDF** é uma ferramenta simples de linha de comando desenvolvida em Python para **separar páginas de arquivos PDF** ou criar recortes de páginas específicas de forma rápida e automatizada.
-
----
-
-## Funcionalidades
-
-* Separar um PDF em várias partes por intervalos de páginas (ex: `1-10`).
-* Extrair páginas específicas e não sequenciais (ex: `1,5,9`).
-* Gerar PDFs individuais para *cada* página de um documento (modo "split").
-* Fácil de usar através do terminal.
+A simple command-line tool built in Python to **split PDF pages** or extract specific page ranges quickly and automatically.
 
 ---
 
-## Pré-requisitos
+## Features
 
-* Python 3.6 ou superior
-* Biblioteca [PyPDF2](https://pypi.org/project/PyPDF2/)
+- Split a PDF into multiple parts by page range (e.g. `1-10`).
+- Extract specific, non-sequential pages (e.g. `1,5,9`).
+- Generate individual PDFs for *each* page of a document (split mode).
+- Easy to use directly from the terminal.
 
 ---
 
-## Instalação
+## Requirements
 
-1.  Clone este repositório ou baixe o script `cortador.py`.
-2.  Instale a dependência necessária:
+- Python 3.6 or higher
+- [PyPDF2](https://pypi.org/project/PyPDF2/) library
+
+---
+
+## Installation
+
+1. Clone this repository or download the `cortador.py` script.
+2. Install the required dependency:
     ```bash
     pip install PyPDF2
     ```
 
 ---
 
-## Como Usar
+## Usage
 
-Esta ferramenta funciona de modo interativo. Você não precisa passar argumentos ao executá-la.
+This tool runs interactively — no command-line arguments needed.
 
-1.  Rode o script no seu terminal:
+1. Run the script in your terminal:
     ```bash
     python3 cortador.py
     ```
 
-2.  O script vai solicitar o caminho para o arquivo que você deseja dividir:
+2. The script will prompt you for the path to the PDF file you want to split:
     ```
-    Caminho do PDF original:
+    Original PDF path:
     ```
 
-3.  Digite ou cole o caminho completo do seu arquivo PDF (ex: `documentos/meu_arquivo.pdf`) e pressione Enter.
+3. Type or paste the full path to your PDF file (e.g. `documents/my_file.pdf`) and press Enter.
 
-4.  Pronto! A ferramenta irá informar o total de páginas e salvará cada uma delas como um novo arquivo PDF no mesmo diretório.
+4. Done! The tool will display the total page count and save each page as a new PDF file in the same directory.
